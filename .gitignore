@@ -1,0 +1,10 @@
+## .NET / Visual Studio gitignore
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+.DS_Store
+Thumbs.db
